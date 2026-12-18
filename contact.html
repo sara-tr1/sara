@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>جامعة بابل | التواصل</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header"><div class="nav-wrap">
+    <a class="brand" href="index.html"><span class="monogram">ب</span><span>جامعة بابل<small>UNIVERSITY OF BABYLON</small></span></a>
+    <nav aria-label="القائمة الرئيسية"><a href="index.html">الرئيسية</a><a href="about.html">عن الجامعة والكليات</a><a href="contact.html" aria-current="page">التواصل</a></nav>
+    <a class="official" href="https://www.uobabylon.edu.iq/">الموقع الرسمي</a>
+  </div></header>
+  <main>
+    <section class="page-head"><div class="wrap"><p class="eyebrow">دليل التواصل</p><h1>تواصل مع الجامعة</h1><p>اعثر على بيانات الاتصال واستكشف نموذج الاستفسارات التعليمي.</p></div></section>
+    <section class="wrap section contact-grid">
+      <div class="contact-info">
+        <h2>معلومات الجامعة</h2>
+        <dl><dt>الحرم الرئيسي</dt><dd>العراق، بابل، الحلة، طريق الحلة – النجف.</dd><dt>صندوق البريد</dt><dd>ص.ب 4 – الحلة</dd><dt>رقم منشور في صفحة التسجيل</dt><dd dir="ltr"><a href="tel:+9647803678192">+964 780 367 8192</a></dd><dt>البريد الإلكتروني</dt><dd><a href="mailto:admin@uobabylon.edu.iq">admin@uobabylon.edu.iq</a></dd></dl>
+        <a class="text-link" href="https://www.uobabylon.edu.iq/students/complaints.aspx">مصدر الاتصال الرسمي</a>
+        <img src="campus.webp" alt="صورة توضيحية لحرم جامعي">
+      </div>
+      <form id="contactForm" class="panel">
+        <h2>أرسل استفساراً تجريبياً</h2>
+        <p class="note">هذا نموذج تدريبي غير مرتبط بالجامعة. استخدم بيانات تجريبية فقط.</p>
+        <label for="name">الاسم</label><input id="name" name="name" required maxlength="70" placeholder="اسم تجريبي">
+        <label for="email">البريد الإلكتروني</label><input type="email" id="email" name="email" required placeholder="student@example.com">
+        <label for="subject">الموضوع</label><input id="subject" name="subject" required maxlength="100" placeholder="موضوع الاستفسار">
+        <label for="message">الرسالة</label><textarea id="message" name="message" required maxlength="500" rows="5" placeholder="اكتب استفسارك هنا"></textarea>
+        <p id="remaining" class="note">0 / 500 حرف</p>
+        <button class="button" type="submit">تحقق من الاستفسار</button>
+        <div class="notice" id="result" role="status" hidden></div>
+      </form>
+    </section>
+    <section class="wrap section faq">
+      <h2>أسئلة شائعة</h2>
+      <details><summary>أين يقع الحرم الجامعي الرئيسي؟</summary><p>على طريق الحلة – النجف، غرب مدينة الحلة.</p></details>
+      <details><summary>كيف أتعرف على جميع الكليات؟</summary><p>راجع <a class="text-link" href="https://colleges.uobabylon.edu.iq/">دليل الكليات الرسمي</a> للاطلاع على القائمة وروابطها.</p></details>
+      <details><summary>هل يُرسل النموذج إلى الجامعة فعلاً؟</summary><p>لا. يتأكد النموذج من المدخلات محلياً فقط، وللتواصل الفعلي استخدم قنوات الجامعة الرسمية.</p></details>
+    </section>
+  </main>
+  <footer><div class="wrap footer-row"><span>جامعة بابل · مشروع جامعي تعليمي غير رسمي</span><a href="https://www.uobabylon.edu.iq/">بوابة الجامعة الرسمية</a><span>الصور توضيحية</span></div></footer>
+</body>
+</html>

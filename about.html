@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>جامعة بابل | عن الجامعة والكليات</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header"><div class="nav-wrap">
+    <a class="brand" href="index.html"><span class="monogram">ب</span><span>جامعة بابل<small>UNIVERSITY OF BABYLON</small></span></a>
+    <nav aria-label="القائمة الرئيسية"><a href="index.html">الرئيسية</a><a href="about.html" aria-current="page">عن الجامعة والكليات</a><a href="contact.html">التواصل</a></nav>
+    <a class="official" href="https://www.uobabylon.edu.iq/">الموقع الرسمي</a>
+  </div></header>
+  <main>
+    <section class="page-head"><div class="wrap"><p class="eyebrow">منذ 1991</p><h1>عن جامعة بابل</h1><p>جامعة عراقية حكومية تمتد جذورها في مدينة الحلة.</p></div></section>
+    <section class="wrap section about-grid">
+      <div><h2>تاريخ الجامعة ورسالتها</h2><p>أُنشئت جامعة بابل في 25 نيسان 1991. يقع حرمها الرئيسي غرب الحلة على طريق الحلة – النجف، وتوجد لها مجمعات أخرى في المدينة.</p><p>تهدف الجامعة إلى تطوير التعليم والبحث العلمي، وإعداد خريجين قادرين على المساهمة في المجتمع وابتكار حلول لمشكلاته.</p>
+        <a class="text-link" href="https://uobabylon.edu.iq/chancellor/about.aspx">المصدر: نبذة الجامعة الرسمية</a>
+      </div>
+      <img src="campus.webp" alt="صورة توضيحية لساحة وممرات حرم جامعي">
+    </section>
+    <section class="wrap section" id="colleges">
+      <div class="heading"><div><p class="eyebrow">الدليل الأكاديمي</p><h2>تعرّف إلى بعض كليات الجامعة</h2></div><a class="text-link" href="https://colleges.uobabylon.edu.iq/">الدليل الرسمي لجميع الكليات</a></div>
+      <div class="filters">
+        <div><label for="search">ابحث عن كلية</label><input id="search" type="search" placeholder="مثال: الهندسة"></div>
+        <div><label for="field">المجال الدراسي</label><select id="field"><option value="all">جميع المجالات</option><option value="tech">التقنية</option><option value="engineering">الهندسة</option><option value="medical">الطب</option><option value="arts">الفنون</option></select></div>
+      </div>
+      <p id="count" class="count" aria-live="polite">عدد الكليات المعروضة: 4</p>
+      <div class="cards college-grid">
+        <article class="card college" data-field="tech"><img src="it.webp" alt="مختبر حاسوب تعليمي"><div><span class="tag">التقنية</span><h3>كلية تكنولوجيا المعلومات</h3><p>المعلوماتية والتقنيات الرقمية.</p><a class="text-link" href="contact.html?college=it">استفسر عن الكلية</a></div></article>
+        <article class="card college" data-field="engineering"><img src="engineering.webp" alt="طلبة ومعدات داخل ورشة هندسية"><div><span class="tag">الهندسة</span><h3>كلية الهندسة</h3><p>الدراسة الهندسية والمهارات التطبيقية.</p><a class="text-link" href="contact.html?college=engineering">استفسر عن الكلية</a></div></article>
+        <article class="card college" data-field="medical"><img src="medicine.webp" alt="نموذج تشريحي في قاعة تعليم الطب"><div><span class="tag">الطب</span><h3>كلية الطب</h3><p>العلوم الطبية والتدريب السريري.</p><a class="text-link" href="contact.html?college=medicine">استفسر عن الكلية</a></div></article>
+        <article class="card college" data-field="arts"><img src="arts.webp" alt="طلبة يرسمون داخل مرسم فني"><div><span class="tag">الفنون</span><h3>كلية الفنون الجميلة</h3><p>الفنون التشكيلية والمسرحية والتصميم والتربية الفنية.</p><a class="text-link" href="contact.html?college=arts">استفسر عن الكلية</a></div></article>
+      </div>
+      <p id="empty" class="notice" hidden>لا توجد كلية مطابقة. جرّب البحث باسم مختلف.</p>
+    </section>
+    <section class="wrap section"><div class="callout"><div><h2>هل لديك استفسار؟</h2><p>اعرف عنوان الجامعة وقنوات التواصل الرسمية.</p></div><a class="button" href="contact.html">صفحة التواصل</a></div></section>
+  </main>
+  <footer><div class="wrap footer-row"><span>جامعة بابل · مشروع جامعي تعليمي غير رسمي</span><a href="https://www.uobabylon.edu.iq/">بوابة الجامعة الرسمية</a><span>الصور توضيحية</span></div></footer>
+</body>
+</html>
